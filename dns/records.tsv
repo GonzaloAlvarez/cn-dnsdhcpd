@@ -121,3 +121,4 @@ lan	rpid8.lan	A	10.1.1.133	300	true
 lan	rpid9.lan	A	10.0.0.191	300	true
 lan	rpid10.lan	A	10.0.0.193	300	true
 lan	rpid11.lan	A	10.0.0.188	300	true
+lab.gn.al	alerts.lab.gn.al	A	10.1.1.140	300	false
