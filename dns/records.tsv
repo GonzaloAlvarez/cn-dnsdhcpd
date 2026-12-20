@@ -46,6 +46,7 @@ lab.gn.al	roms.lab.gn.al	A	10.1.1.140	300	false
 lab.gn.al	docs.lab.gn.al	A	10.1.1.140	300	false
 lab.gn.al	drive.lab.gn.al	A	10.1.1.140	300	false
 lab.gn.al	devices.lab.gn.al	A	10.1.1.140	300	false
+lab.gn.al	irc.lab.gn.al	A	10.1.1.140	300	false
 lab.gn.al	gitlab.lab.gn.al	A	10.0.0.231	300	false
 lab.gn.al	registry.lab.gn.al	A	10.0.0.231	300	false
 lab.gn.al	pages.lab.gn.al	A	10.0.0.231	300	false
